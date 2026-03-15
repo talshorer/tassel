@@ -5,3 +5,5 @@ edition.workspace = true
 
 [dependencies]
 rapidhash.workspace = true
+
+tassel-derive = { path = "../tassel-derive" }

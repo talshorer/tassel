@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "tassel",
+    "tassel-derive",
 ]
 
 [workspace.package]
@@ -9,4 +10,7 @@ version = "0.1.0"
 edition = "2024"
 
 [workspace.dependencies]
+proc-macro2 = "1"
+quote = "1"
 rapidhash = "4.4.1"
+syn = "2"

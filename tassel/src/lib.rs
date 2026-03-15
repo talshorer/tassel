@@ -1,4 +1,7 @@
 mod integer;
+mod r#struct;
+
+extern crate self as tassel;
 
 /// A stable hash of a type that's guaranteed to change if and only if the type's ABI changes.
 /// Can be used in static asserts with a previously-calculated value to ensure a type's ABI can't change without failing a build.
@@ -9,6 +12,8 @@ mod integer;
 pub unsafe trait Tassel {
     const TASSEL: u128;
 }
+
+pub use tassel_derive::Tassel;
 
 const fn tassel_digest64(a: u64, b: u64) -> u64 {
     let abytes = a.to_le_bytes();

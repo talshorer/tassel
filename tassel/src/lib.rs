@@ -1,3 +1,5 @@
+mod integer;
+
 /// A stable hash of a type that's guaranteed to change if and only if the type's ABI changes.
 /// Can be used in static asserts with a previously-calculated value to ensure a type's ABI can't change without failing a build.
 ///
